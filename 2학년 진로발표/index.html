@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>인터랙티브 캐릭터</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background">
+    <div class="scene">
+      <div id="character" class="character" tabindex="0" aria-label="대화 가능한 캐릭터">
+        <!-- Main character image: use MEGUMI_1.jfif, MEGUMI_2.jfif, MEGUMI_3.jfif -->
+  <img id="character-img" src="assets/MEGUMI_1.jfif" alt="character" onerror="this.onerror=null; this.src='assets/MEGUMI_100.jfif'">
+      </div>
+
+      <div id="dialogue" class="dialogue" aria-live="polite"></div>
+
+      <div class="toolbar">
+        <div class="gifts">
+          <button class="gift-btn" data-type="book" title="책" aria-label="책">
+            <img src="assets/book.svg" class="gift" draggable="true" data-gift="책" data-type="book" alt="책">
+            <div class="gift-label">책</div>
+          </button>
+          <button class="gift-btn" data-type="eel" title="장어덮밥" aria-label="장어덮밥">
+            <img src="assets/tea.svg" class="gift" draggable="true" data-gift="장어덮밥" data-type="eel" alt="장어덮밥">
+            <div class="gift-label">장어덮밥</div>
+          </button>
+          <button class="gift-btn locked" data-type="bouquet" title="꽃다발(호감 100 필요)" aria-label="꽃다발">
+            <img src="assets/bouquet.svg" class="gift" draggable="true" data-gift="꽃다발" data-type="bouquet" alt="꽃다발">
+            <div class="gift-label">꽃다발</div>
+          </button>
+        </div>
+        <div class="status">호감도: <span id="love">0</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

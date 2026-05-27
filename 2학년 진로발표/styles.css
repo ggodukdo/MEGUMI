@@ -1,0 +1,24 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter, 'Noto Sans KR', system-ui, Arial}
+:root{--bg1:#a2d2ff;--bg2:#bde0fe;--panel:#ffffffee;--accent:#ffb4a2}
+html,body,#character{height:100%}
+body{min-height:100vh;background:linear-gradient(180deg,var(--bg1),var(--bg2));display:flex;align-items:center;justify-content:center}
+.scene{width:100%;max-width:1200px;margin:24px;padding:28px;background:var(--panel);border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,0.12);position:relative;overflow:visible}
+.background{padding:20px}
+.character{width:520px;height:700px;margin:0 auto;display:flex;align-items:flex-end;justify-content:center;cursor:pointer;transition:transform .12s}
+.character img{width:520px;height:auto;display:block}
+.character:active{transform:scale(.98)}
+.dialogue{min-height:64px;background:rgba(255,255,255,0.9);border-radius:12px;padding:12px;margin-top:16px;max-width:720px;margin-left:auto;margin-right:auto;font-size:18px;color:#222;line-height:1.4;box-shadow:0 4px 18px rgba(0,0,0,0.06)}
+.toolbar{position:absolute;right:20px;top:20px;display:flex;flex-direction:column;gap:16px;align-items:center}
+.gifts{display:flex;flex-direction:column;gap:12px}
+.gift{width:72px;height:72px;border-radius:12px;box-shadow:0 8px 22px rgba(0,0,0,0.14);background:white;padding:8px}
+.gift-btn{display:flex;flex-direction:column;align-items:center;gap:6px;background:transparent;border:none;padding:0;cursor:pointer}
+.gift-btn .gift{pointer-events:auto}
+.gift-label{font-size:12px;color:#333;background:rgba(255,255,255,0.9);padding:3px 6px;border-radius:8px;margin-top:4px}
+.gift-btn.locked{opacity:0.36;pointer-events:none}
+.gift-btn.selected{outline:3px solid rgba(99,102,241,0.18);transform:scale(1.03)}
+.gift:active{cursor:grabbing}
+.gift.locked{opacity:0.38;filter:grayscale(.6);pointer-events:none}
+.gift.selected{outline:3px solid rgba(99,102,241,0.18);transform:scale(1.03)}
+.status{background:rgba(255,255,255,0.7);padding:8px 12px;border-radius:10px;font-weight:600}
+@media (max-width:1024px){.scene{padding:20px}.character{width:320px;height:420px}.gift{width:72px;height:72px}}
+@media (max-width:640px){.scene{padding:16px}.character{width:240px;height:320px}.gift{width:56px;height:56px}}
